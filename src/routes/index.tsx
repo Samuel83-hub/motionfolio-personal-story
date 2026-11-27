@@ -201,7 +201,7 @@ function Portfolio() {
   }, []);
 
   useEffect(() => {
-    document.documentElement.dataset.theme = theme;
+    document.documentElement.dataset["theme"] = theme;
     if (themeReady) {
       window.localStorage.setItem("samuvel-portfolio-theme", theme);
     }
